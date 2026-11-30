@@ -1,0 +1,144 @@
+/* VOICE work: a CA firm's plain, factual notice board (ICAI: no self-praise)
+   IDEA a printed appeal-route chart from a tax office wall
+   PICTURE the home page "appeal route" chart: GST and income tax, step by step, with time limits
+   COLOUR deep green ground band, cream page, rust accent for time limits (same as the identity kit)
+   TYPE Hind for headings and text (shows Hindi and English well)
+   LAYOUT title across the top, chart full width under it; on phones the chart turns vertical */
+
+:root{
+  --bg:#f7f3ec;--panel:#fffdf9;--ink:#1c2523;--muted:#56625f;--line:#e2dacb;
+  --green:#12403c;--green2:#1d5a54;--rust:#b5532f;--soft:#e9efec;
+  --on:#f7f3ec;--on2:#bfd3ce;--btnink:#fffaf3;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#101716;--panel:#161f1d;--ink:#e9e5dd;--muted:#a6b3af;--line:#2a3532;--green:#0b2a27;--green2:#6fb3a8;--rust:#e38d67;--soft:#1a2724;--on:#f2ece2;--on2:#a9c4be;--btnink:#1d110b;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#101716;--panel:#161f1d;--ink:#e9e5dd;--muted:#a6b3af;--line:#2a3532;--green:#0b2a27;--green2:#6fb3a8;--rust:#e38d67;--soft:#1a2724;--on:#f2ece2;--on2:#a9c4be;--btnink:#1d110b;color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Hind,"Nirmala UI","Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0}
+p{margin:0 0 1em}
+a{color:var(--green2)}
+img{max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--panel);padding:8px 12px;z-index:9}
+
+/* top bar */
+.top{background:var(--green);color:var(--on)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding-block:16px;border-bottom:1px solid rgba(255,255,255,.12)}
+.firm{color:var(--on);text-decoration:none;line-height:1.2}
+.firm b{display:block;font-size:20px;font-weight:600}
+.firm span{font-size:14px;color:var(--on2)}
+.nav{display:flex;flex-wrap:wrap;gap:4px 4px;margin:0;padding:0;list-style:none}
+.nav a{display:block;padding:8px 11px;border-radius:6px;color:var(--on2);text-decoration:none;font-size:16px}
+.nav a:hover,.nav a:focus-visible{color:var(--on);background:rgba(255,255,255,.08)}
+.nav a[aria-current="page"]{color:var(--on);box-shadow:inset 0 -2px 0 var(--rust)}
+
+/* page heads */
+.head{padding-block:clamp(36px,6vw,72px) clamp(32px,5vw,56px)}
+.head h1{font-size:clamp(32px,5vw,52px);max-width:820px;color:var(--on)}
+.head p{max-width:680px;margin:16px 0 0;font-size:19px;color:var(--on2)}
+.head .crumb{font-size:15px;margin:0 0 14px;color:var(--on2)}
+.head .crumb a{color:var(--on2)}
+
+/* home hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px;align-items:end;padding-block:clamp(36px,6vw,72px) 30px}
+.hero h1{font-size:clamp(34px,5.4vw,56px);color:var(--on)}
+.hero .sub{margin:16px 0 0;font-size:19px;color:var(--on2);max-width:640px}
+.facts{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:15px;color:var(--on2);border-left:2px solid var(--rust);padding-left:18px}
+.facts dt{color:var(--on2)}
+.facts dd{margin:0;color:var(--on);font-weight:600;white-space:nowrap}
+
+/* appeal route chart */
+.route{background:var(--panel);color:var(--ink);border-radius:12px 12px 0 0;padding:clamp(18px,3vw,32px);margin-top:12px}
+.route h2{font-size:clamp(22px,2.6vw,28px)}
+.route .lede{color:var(--muted);margin:6px 0 20px;max-width:760px}
+.track{display:grid;grid-template-columns:120px repeat(4,minmax(0,1fr));gap:0;align-items:stretch;margin-top:10px}
+.track+.track{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.lane{font-weight:700;font-size:18px;color:var(--green2);padding:10px 12px 0 0}
+.stn{position:relative;padding:12px 18px 12px 0}
+.stn::before{content:"";position:absolute;left:0;right:0;top:22px;height:4px;background:var(--green2);opacity:.85}
+.stn:last-child::before{right:50%}
+.stn i{position:relative;display:block;width:22px;height:22px;border-radius:50%;background:var(--panel);border:4px solid var(--green2);margin-bottom:10px}
+.stn b{display:block;font-size:17px;line-height:1.25}
+.stn small{display:block;font-size:15px;color:var(--muted);line-height:1.4;margin-top:4px}
+.stn .t{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:var(--btnink);background:var(--rust);padding:2px 9px;border-radius:4px;white-space:nowrap}
+.route .note{font-size:14px;color:var(--muted);margin:20px 0 0}
+
+/* sections */
+.sec{padding-block:clamp(40px,6vw,72px)}
+.sec h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}
+.lead{color:var(--muted);max-width:700px;font-size:18px}
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px 24px}
+.alt .card{background:var(--bg)}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p,.card li{color:var(--muted);font-size:16px}
+.card ul{margin:0;padding-left:20px}
+.card li{margin:3px 0}
+.card .more{display:inline-block;margin-top:10px;font-weight:600;color:var(--rust);text-decoration:none}
+.card .more:hover{text-decoration:underline}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--green2);background:var(--soft);padding:2px 10px;border-radius:20px;margin-bottom:10px}
+.date{font-size:14px;color:var(--muted)}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+.dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 22px}
+.dl dt{color:var(--muted)}
+.dl dd{margin:0;font-weight:500}
+.notice{margin:0;padding:14px 18px;border-left:3px solid var(--rust);background:var(--soft);border-radius:0 8px 8px 0;font-size:15px;color:var(--muted)}
+.notice b{color:var(--ink)}
+
+/* people */
+.person h3{font-size:21px}
+.person .role{margin:2px 0 12px;font-weight:600;color:var(--rust)}
+.person p{margin:4px 0}
+.person .q{color:var(--ink);font-weight:500}
+
+/* articles */
+.article{max-width:760px}
+.article h2{font-size:clamp(24px,3vw,30px);margin:40px 0 10px}
+.article h3{font-size:21px;margin:28px 0 8px}
+.article ul,.article ol{padding-left:22px}
+.article li{margin:6px 0}
+.article .meta{color:var(--muted);font-size:15px;margin-bottom:24px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin:22px 0}
+.box h3{margin-top:0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--soft)}
+.src{font-size:15px;color:var(--muted)}
+.src li{overflow-wrap:anywhere}
+.hi{font-family:Hind,"Nirmala UI",sans-serif}
+
+/* video list */
+.empty{border:1px dashed var(--line);border-radius:10px;padding:28px;color:var(--muted);background:var(--panel)}
+
+/* footer */
+.foot{background:var(--green);color:var(--on2);font-size:15px;margin-top:0}
+.foot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px 40px;padding-block:32px}
+.foot b{color:var(--on);display:block;margin-bottom:4px}
+.foot a{color:var(--on2)}
+.foot p{margin:0 0 4px}
+.foot .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;font-size:14px}
+
+@media (max-width:860px){
+  .hero,.two{grid-template-columns:minmax(0,1fr)}
+  .track{grid-template-columns:minmax(0,1fr)}
+  .lane{padding:0 0 4px}
+  .stn{padding:0 0 18px 40px}
+  .stn::before{left:9px;right:auto;top:0;bottom:0;width:4px;height:auto}
+  .stn:first-of-type::before{top:12px}
+  .stn:last-child::before{bottom:auto;height:12px;right:auto}
+  .stn i{position:absolute;left:0;top:2px;margin:0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .nav a{padding:6px 8px;font-size:15px}
+  table{font-size:14px}
+  th,td{padding:8px 6px}
+}
+@media print{.top,.foot,.nav{display:none}}
