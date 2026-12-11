@@ -53,6 +53,7 @@ svg{flex:none}
 .firm{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;line-height:1.15}
 .firm:hover{color:var(--ink)}
 .firm .mark{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--green);color:var(--on);font:600 14px/1 var(--sans);letter-spacing:.06em;flex:none}
+.firm .ca-logo{height:48px;width:auto;flex:none;background:#fff;border-radius:6px}
 .firm b{display:block;font:600 19px/1.15 var(--serif);letter-spacing:-.01em}
 .firm small{display:block;font-size:13.5px;color:var(--muted);margin-top:3px}
 .nav{display:flex;gap:2px;margin:0;padding:0;list-style:none;align-items:center}
@@ -72,7 +73,7 @@ svg{flex:none}
   .nav{flex-direction:column;align-items:stretch;padding:10px max(5vw,16px) 16px}
   .nav a{padding:12px 14px;border-radius:10px;font-size:17px}
 }
-@media (max-width:420px){.firm small{display:none}.firm b{font-size:17px}}
+@media (max-width:420px){.firm .ca-logo{height:40px}.firm small{display:none}.firm b{font-size:17px}}
 
 /* ---------- shared pieces ---------- */
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin:0 0 16px}
@@ -302,7 +303,10 @@ svg{flex:none}
 .svc-nav a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;color:var(--ink);text-decoration:none;font-size:15.5px;line-height:1.3}
 .svc-nav a:hover{background:var(--sand);color:var(--ink)}
 .svc-nav svg{width:18px;height:18px;color:var(--green2)}
-.svc-list{display:grid;gap:20px}
+.svc-list{display:grid;gap:20px;padding-bottom:45vh}
+.svc{scroll-margin-top:110px}
+.svc:target{border-color:var(--rust);box-shadow:0 0 0 3px rgba(176,84,44,.18);animation:svcflash 1.6s ease-out}
+@keyframes svcflash{0%{background:color-mix(in srgb,var(--rust) 16%,var(--paper))}100%{background:var(--paper)}}
 .svc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:auto 1fr;gap:6px 22px}
 .svc .ic{grid-row:span 2;display:grid;place-items:center;width:56px;height:56px;border-radius:15px;background:var(--green);color:var(--gold)}
 .svc .ic svg{width:27px;height:27px}
@@ -311,7 +315,7 @@ svg{flex:none}
 .svc ul{grid-column:1/-1;list-style:none;margin:18px 0 0;padding:18px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
 .svc ul li{display:flex;gap:10px;font-size:16px}
 .svc ul li svg{width:18px;height:18px;margin-top:4px;color:var(--rust)}
-@media (max-width:900px){.svc-layout{grid-template-columns:1fr}.svc-nav{position:static}.svc-nav nav{display:flex;flex-wrap:wrap;gap:6px}.svc-nav a{border:1px solid var(--line);border-radius:999px;padding:7px 12px}}
+@media (max-width:900px){.svc-list{padding-bottom:0}.svc{scroll-margin-top:90px}.svc-layout{grid-template-columns:1fr}.svc-nav{position:static}.svc-nav nav{display:flex;flex-wrap:wrap;gap:6px}.svc-nav a{border:1px solid var(--line);border-radius:999px;padding:7px 12px}}
 @media (max-width:640px){.svc{grid-template-columns:1fr}.svc .ic{grid-row:auto;margin-bottom:10px}.svc ul{grid-template-columns:1fr}}
 
 /* ---------- articles index ---------- */
