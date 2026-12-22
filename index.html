@@ -1,134 +1,355 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="theme-color" content="#12403c">
-<title>Shreekant Sharma &amp; Associates, Chartered Accountants, Ranchi, Jharkhand</title>
+<meta name="theme-color" content="#16382b">
 <meta name="description" content="Shreekant Sharma & Associates, Chartered Accountants, Ranchi, Jharkhand. ICAI FRN 020073C. GST and income tax appeals, Jharkhand industrial subsidy, compliance, audit, valuation.">
 <link rel="canonical" href="https://cashreekantsharma.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&amp;family=Hind:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="assets/style.css?v=3">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<title>Shreekant Sharma &amp; Associates, Chartered Accountants, Ranchi, Jharkhand</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,560;1,9..144,480&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#16382b; --green-2:#0f2b20; --cream:#f7f2e7; --sand:#efe6d4;
+    --gold:#8a6414; --gold-soft:#d9b45c; --rust:#a3441f; --ink:#22312a;
+    --muted:#526158; --line:#ddd2bc; --white:#fffdf8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  .serif{font-family:Fraunces,Georgia,serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:2px}
+  .hero :focus-visible,.appeal :focus-visible,footer :focus-visible{outline-color:var(--gold-soft)}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--green);color:var(--cream);padding:12px 18px;z-index:20;font-weight:600}
+  .skip:focus{left:8px;top:8px}
+  h1,h2.sec,h3{text-wrap:balance}
+  .disclaimer a,.appeal .note a{text-underline-offset:3px}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+  .preview-bar{background:var(--rust);color:#fff;text-align:center;font-size:13px;font-weight:600;letter-spacing:.02em;padding:8px 16px}
+
+  /* Header: one calm bar, no crowded utility strip, no pasted-on logo box */
+  header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  .head{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .mark{width:44px;height:44px;border:1.5px solid var(--green);border-radius:50%;display:grid;place-items:center;
+        font-family:Fraunces,Georgia,serif;font-size:17px;color:var(--green);flex:none}
+  .brand b{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:20px;color:var(--green);display:block;line-height:1.15}
+  .brand span{font-size:12.5px;color:var(--muted)}
+  nav{display:flex;gap:26px;font-size:14.5px;font-weight:500}
+  nav a{text-decoration:none;color:var(--ink);padding:12px 2px;display:inline-flex;align-items:center;min-height:44px}
+  nav a.on{color:var(--green);border-bottom:2px solid var(--gold)}
+  nav a:hover{color:var(--rust)}
+  .head-contact{font-size:13.5px;color:var(--muted);text-align:right}
+  .head-contact b{color:var(--green);font-size:15px}
+  @media(max-width:860px){header{position:static}.head{flex-wrap:wrap;padding:12px 0}.head-contact{display:none}nav{order:3;width:100%;flex-wrap:wrap;gap:2px 18px}.brand b{font-size:18px}.wrap{padding:0 20px}}
+
+  /* Hero */
+  .hero{background:var(--green);color:var(--cream);position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:56px;padding:72px 0 0;position:relative}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:36px;padding-top:48px}}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:480;font-size:clamp(34px,4.6vw,54px);line-height:1.12;letter-spacing:-.01em}
+  h1 em{font-style:italic}
+  .hero p.lead{margin-top:22px;font-size:17px;color:#e6ddc9;max-width:56ch}
+  .hero-actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:6px}
+  .btn-rust{background:var(--rust);color:#fff}
+  .btn-ghost{border:1px solid #7d968a;color:var(--cream)}
+  .ledger{background:var(--green-2);border:1px solid #2c4d3d;border-radius:6px;padding:26px 28px;align-self:start}
+  .ledger h2{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:19px;margin-bottom:14px}
+  .ledger dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;font-size:14.5px}
+  .ledger dt{color:#b9c8bd}.ledger dd{text-align:right;color:var(--cream);font-weight:500}
+  .ledger .who{display:flex;gap:14px;align-items:center;border-top:1px solid #2c4d3d;margin-top:20px;padding-top:18px}
+  .ledger .who img{width:54px;height:54px;border-radius:50%;object-fit:cover}
+  .ledger .who b{display:block;font-family:Fraunces,Georgia,serif;font-size:16.5px}
+  .ledger .who span{font-size:13px;color:#b9c8bd}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2c4d3d;margin-top:56px;position:relative}
+  .stats div{padding:18px 18px 22px;border-left:1px solid #2c4d3d}
+  .stats div:first-child{border-left:none;padding-left:0}
+  .stats b{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:23px;color:var(--cream);display:inline;margin-right:8px;line-height:1.2}
+  .stats span{font-size:13.5px;color:#cfd8c8}
+  @media(max-width:640px){.stats{grid-template-columns:1fr 1fr}.stats div{border-left:none;padding-left:0}section{padding:52px 0}.hero-actions .btn{flex:1 1 auto;justify-content:center}.ledger{padding:22px 20px}.ledger dl{gap:8px 14px}.route{padding:24px 20px}.panel{padding:26px 22px}}
+
+  .disclaimer{background:var(--sand);border-bottom:1px solid var(--line)}
+  .disclaimer p{padding:16px 0;font-size:14.5px;color:#4c4636;max-width:92ch}
+  .disclaimer b{color:var(--rust)}
+
+  section{padding:72px 0}
+  .sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+  @media(max-width:760px){.sec-head{grid-template-columns:1fr;gap:12px}}
+  h2.sec{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(28px,3.4vw,38px);color:var(--green);line-height:1.15}
+  .sec-head p{color:var(--muted);font-size:16px;max-width:52ch;justify-self:end}
+  @media(max-width:760px){.sec-head p{justify-self:start}}
+
+  /* Practice areas as a ledger, not identical cards: no dead white space */
+  .practice{border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:64px 1fr 1.2fr 110px;gap:28px;padding:26px 6px;border-bottom:1px solid var(--line);align-items:start;text-decoration:none}
+  .row:hover{background:var(--white)}
+  .row .no{font-family:Fraunces,Georgia,serif;font-size:20px;color:var(--gold);padding-top:2px}
+  .row h3{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:21px;color:var(--green);line-height:1.25}
+  .row p{color:var(--muted);font-size:15px}
+  .row p b{color:var(--ink);font-weight:600}
+  .row .go{color:var(--rust);font-weight:600;font-size:14.5px;text-align:right;padding-top:4px;white-space:nowrap}
+  @media(max-width:760px){.row{grid-template-columns:44px 1fr}.row p{grid-column:2}.row .go{display:none}}
+
+  /* Appeal route */
+  .appeal{background:var(--green);color:var(--cream)}
+  .appeal h2.sec{color:var(--cream)}
+  .appeal .sec-head p{color:#cfd8c8}
+  .route{background:var(--green-2);border:1px solid #2c4d3d;border-radius:6px;padding:30px 32px;margin-bottom:22px}
+  .route h3{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:20px}
+  .route h3 span{color:var(--gold-soft);font-size:14px;font-family:Inter,sans-serif;font-weight:500;margin-left:10px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:26px;position:relative}
+  .steps:before{content:"";position:absolute;left:20px;right:20px;top:19px;border-top:1px solid #3a5c4b}
+  .step{position:relative}
+  .step i{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--gold-soft);color:var(--gold-soft);
+          display:grid;place-items:center;font-style:normal;font-family:Fraunces,Georgia,serif;font-size:16px;background:var(--green-2)}
+  .step:last-child i{background:var(--gold-soft);border-color:var(--gold-soft);color:var(--green-2)}
+  .step h4{font-size:15.5px;margin:14px 0 6px}
+  .step p{font-size:14px;color:#c3d0c2}
+  .pill{display:inline-block;border:1px solid var(--gold-soft);color:var(--gold-soft);font-size:12.5px;font-weight:600;border-radius:4px;padding:3px 9px;margin-top:10px}
+  @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps:before{display:none}.step p{min-height:0}}
+  .appeal .note{font-size:14px;color:#b9c8bd;margin-top:6px}
+
+  /* Partners: photos big enough to matter, names aligned */
+  .partners{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+  @media(max-width:860px){.partners{grid-template-columns:1fr 1fr}}
+  .partner img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:top;border-radius:4px;display:block;background:var(--sand)}
+  .partner h3{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:19px;color:var(--green);margin-top:16px;line-height:1.25;min-height:48px}
+  .partner .role{color:var(--rust);font-weight:600;font-size:13.5px;margin-top:2px}
+  .partner .qual{color:var(--muted);font-size:14px}
+  .team-note{margin-top:30px;color:var(--muted);font-size:15.5px}
+  .team-note a{color:var(--rust);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+
+  /* Guides + videos + WhatsApp: compact, no watermark, no empty halves */
+  .guides{background:var(--sand)}
+  .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 34px}
+  @media(max-width:860px){.guide-grid{grid-template-columns:1fr}}
+  .guide{border-top:2px solid var(--green);padding:20px 2px 24px;text-decoration:none;display:block}
+  .guide:hover h3{color:var(--rust)}
+  .guide .tag{font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+  .guide h3{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:21px;color:var(--green);line-height:1.3;margin:10px 0 8px}
+  .guide p{color:var(--muted);font-size:14.5px}
+  .guide .go{color:var(--rust);font-weight:600;font-size:14.5px;display:block;margin-top:16px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+  @media(max-width:860px){.duo{grid-template-columns:1fr}}
+  .panel{border-radius:6px;padding:32px}
+  .panel.dark{background:var(--green);color:var(--cream)}
+  .panel.light{background:var(--white);border:1px solid var(--line)}
+  .panel h3{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:24px;line-height:1.25}
+  .panel p{margin:12px 0 20px;font-size:15px}
+  .panel.dark p{color:#d8dfcd}.panel.light p{color:var(--muted)}
+  .panel .hindi{font-size:15.5px;color:var(--gold-soft)}
+
+  /* Offices */
+  .offices{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:40px}
+  @media(max-width:860px){.offices{grid-template-columns:1fr}}
+  .office h3{font-family:Fraunces,Georgia,serif;font-weight:560;font-size:22px;color:var(--green);margin-bottom:10px}
+  .office p{color:var(--muted);font-size:15px}
+  .office a.map{color:var(--rust);font-weight:600;font-size:14.5px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;margin-top:6px}
+  .office .line{display:flex;justify-content:space-between;gap:18px;padding:6px 0;min-height:44px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);font-size:15px}
+  .office .line span{color:var(--muted)}
+  .office .line b{font-weight:600;color:var(--green);text-align:right;overflow-wrap:anywhere}
+
+  footer{background:var(--green-2);color:#c3d0c2;padding:56px 0 34px;font-size:14.5px}
+  .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+  @media(max-width:860px){.foot{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.foot{grid-template-columns:1fr;gap:26px}.partners{gap:18px}.partner h3{min-height:0;font-size:17px}}
+  footer h4{font-family:Fraunces,Georgia,serif;color:var(--cream);font-size:17px;font-weight:560;margin-bottom:14px}
+  footer a{color:#c3d0c2;text-decoration:none;display:block;padding:9px 0;min-height:44px}
+  footer a:hover{color:var(--gold-soft)}
+  .foot-base{border-top:1px solid #2c4d3d;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;font-size:13.5px;color:#93a894}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="util"><div class="wrap">
-<div class="grp"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+918797747924">+91 87977 47924</a><span class="hide-s">&nbsp;· <a href="https://wa.me/918797747924" target="_blank" rel="noopener">WhatsApp</a></span></span><span class="hide-s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:shreekant.sharmaa@gmail.com">shreekant.sharmaa@gmail.com</a></span><span class="hide-s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mon to Sat, 10:30 AM to 7:30 PM</span></div>
-<span class="frn hide-s">ICAI FRN 020073C</span>
-</div></div>
-<header class="top">
-<div class="wrap bar">
-<a class="firm" href="index.html"><img class="ca-logo" src="assets/ca-india-logo.png" alt="CA India logo" width="713" height="555"><span><b>Shreekant Sharma &amp; Associates</b><small>Chartered Accountants · Ranchi, Jharkhand</small></span></a>
-<input type="checkbox" id="nav-t" class="nav-t" aria-label="Open the menu">
-<label for="nav-t" class="burger" aria-hidden="true"><i></i>Menu</label>
-<nav aria-label="Main"><ul class="nav"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="articles.html">Articles</a></li><li><a href="schemes.html">Schemes</a></li><li><a href="videos.html">Videos</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-</div>
-</header>
+<header><div class="wrap head">
+  <a class="brand" href="index.html"><span class="mark">SS</span>
+    <span><b>Shreekant Sharma &amp; Associates</b><span>Chartered Accountants · Ranchi &amp; Khunti</span></span></a>
+  <nav aria-label="Main"><a class="on" href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="articles.html">Articles</a><a href="schemes.html">Schemes</a><a href="videos.html">Videos</a><a href="contact.html">Contact</a></nav>
+  <div class="head-contact"><b><a href="tel:+918797747924" style="text-decoration:none">+91 87977 47924</a></b><br>Mon–Sat, 10:30 AM – 7:30 PM</div>
+</div></header>
+
 <main id="main">
-<section class="hero">
-<svg class="hero-art" viewBox="0 0 600 600" fill="none" aria-hidden="true"><g stroke="#c8a96a" stroke-width="1.2"><circle cx="300" cy="300" r="290" opacity=".18"/><circle cx="300" cy="300" r="240" opacity=".26"/><circle cx="300" cy="300" r="190" opacity=".34" stroke-dasharray="2 9"/><circle cx="300" cy="300" r="140" opacity=".42"/><circle cx="300" cy="300" r="90" opacity=".3"/></g><g fill="#c8a96a"><circle cx="300" cy="10" r="4" opacity=".7"/><circle cx="60" cy="300" r="3" opacity=".5"/><circle cx="465" cy="135" r="3.5" opacity=".6"/><circle cx="300" cy="160" r="2.5" opacity=".6"/></g></svg>
-<div class="wrap hero-grid">
-<div class="hero-copy">
-<h1>GST and Income Tax Disputes, <em>Jharkhand Subsidy</em>, Audit and Valuation</h1>
-<p class="sub">Shreekant Sharma &amp; Associates is a partnership firm of Chartered Accountants with offices in Ranchi and Khunti. The firm works on tax notices and appeals, industrial subsidy claims, compliance, audit, valuation and bank finance.</p>
-<div class="ctas"><a class="btn primary" href="services.html">See the services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ghost" href="contact.html">Office address and hours</a></div>
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>GST and Income Tax Disputes, <em>Jharkhand Subsidy</em>, Audit and Valuation</h1>
+        <p class="lead">Shreekant Sharma &amp; Associates is a partnership firm of Chartered Accountants with offices in Ranchi and Khunti. The firm works on tax notices and appeals, industrial subsidy claims, compliance, audit, valuation and bank finance.</p>
+        <div class="hero-actions">
+          <a class="btn btn-rust" href="#practice">What the firm works on</a>
+          <a class="btn btn-ghost" href="#offices">Offices &amp; contact</a>
+        </div>
+      </div>
+      <aside class="ledger">
+        <h2>The firm at a glance</h2>
+        <dl>
+          <dt>ICAI firm reg. no.</dt><dd>020073C</dd>
+          <dt>Established</dt><dd>13 January 2015</dd>
+          <dt>Partners</dt><dd>4, all Chartered Accountants</dd>
+          <dt>Offices</dt><dd>Ranchi · Khunti</dd>
+          <dt>Hours</dt><dd>Mon–Sat, 10:30–7:30</dd>
+        </dl>
+        <div class="who">
+          <img src="assets/partners/shreekant-sharma.jpg" alt="CA Shreekant Sharma">
+          <div><b>CA Shreekant Sharma</b><span>Founder and Managing Partner · FCA</span></div>
+        </div>
+      </aside>
+    </div>
+    <div class="stats">
+      <div><b>2015</b><span>Year the firm was established</span></div>
+      <div><b>4</b><span>Partners, all Chartered Accountants</span></div>
+      <div><b>2</b><span>Offices, in Ranchi and Khunti</span></div>
+      <div><b>7</b><span>Practice areas, GST appeals to valuation</span></div>
+    </div>
+  </div>
 </div>
-<aside class="glance" aria-label="The firm at a glance">
-<h2>The firm at a glance</h2>
-<dl>
-<dt>ICAI firm reg. no.</dt><dd>020073C</dd>
-<dt>Established</dt><dd>13 January 2015</dd>
-<dt>Offices</dt><dd>Ranchi and Khunti</dd>
-<dt>Office hours</dt><dd>Mon to Sat, 10:30 to 7:30</dd>
-</dl>
-<div class="mp"><span class="av ph"><img src="assets/partners/shreekant-sharma.jpg" alt="Photo of CA Shreekant Sharma" width="160" height="160" loading="lazy"></span><span><b>CA Shreekant Sharma, FCA</b>Founder and Managing Partner · IBBI Registered Valuer</span></div>
-</aside>
-</div>
-</section>
-<div class="wrap stats"><ul>
-<li><b>2015</b><span>Year the firm was established</span></li>
-<li><b>4</b><span>Partners, all Chartered Accountants</span></li>
-<li><b>2</b><span>Offices, in Ranchi and Khunti</span></li>
-<li><b>7</b><span>Practice areas, from GST appeals to valuation</span></li>
-</ul></div>
 
-<section class="sec tight"><div class="wrap"><div class="notice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><p><b>Please note.</b> This website gives information about the firm only. It is not an advertisement or a solicitation of work. Nothing here is professional advice for your case. Read the <a href="disclaimer.html">disclaimer</a>.</p></div></div></section>
+<div class="disclaimer"><div class="wrap">
+  <p><b>Please note.</b> This website gives information about the firm only. It is not an advertisement or a solicitation of work. Nothing here is professional advice for your case. Read the <a href="disclaimer.html">disclaimer</a>.</p>
+</div></div>
 
-<section class="sec" style="padding-top:clamp(20px,3vw,36px)">
-<div class="wrap">
-<div class="sec-h"><div><p class="eyebrow">Practice areas</p><h2>What the firm works on</h2></div>
-<p>The firm gives these services within the rules of the Institute of Chartered Accountants of India and the law.</p></div>
-<div class="areas"><article class="area big"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></svg></span><span class="num">01</span><h3>GST Notices and Appeals</h3><p>Replies to GST notices, refunds, department audits, search cases and appeals.</p><ul><li>Replies to notices such as ASMT-10, DRC-01A and DRC-01</li><li>First appeals before the Appellate Authority (Form GST APL-01)</li><li>Appeals before the GST Appellate Tribunal</li><li>Refund of GST</li><li>GST audit and special audit by the department</li><li>Inspection, search and seizure</li></ul><a class="more" href="services.html#gst" aria-label="Details: GST Notices and Appeals">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="area big"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10"/><path d="M5 8h14"/><path d="M5 8l-3 6a3 3 0 0 0 6 0z"/><path d="M19 8l-3 6a3 3 0 0 0 6 0z"/></svg></span><span class="num">02</span><h3>Income Tax Assessments and Appeals</h3><p>Help in scrutiny and faceless assessments, and appeals against the orders.</p><ul><li>Replies in scrutiny and faceless assessment</li><li>Appeals before the Commissioner (Appeals) and Joint Commissioner (Appeals)</li><li>Appeals before the Income Tax Appellate Tribunal</li><li>Search and seizure cases</li><li>Applications for stay of demand</li></ul><a class="more" href="services.html#income-tax" aria-label="Details: Income Tax Assessments and Appeals">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="area "><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6h6v15z"/><path d="M7 17h2M12 17h2M17 17h2"/></svg></span><span class="num">03</span><h3>Jharkhand Industrial Subsidy</h3><p>Work under the Jharkhand industrial and MSME policies, inside the scope of a Chartered Accountant.</p><a class="more" href="services.html#subsidy" aria-label="Details: Jharkhand Industrial Subsidy">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="area "><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/></svg></span><span class="num">04</span><h3>GST, Income Tax and Company Law Compliance</h3><p>GST returns with GSTR-9 and GSTR-9C, GST audit, income tax returns and tax audit, TDS, accounts and company law filings.</p><a class="more" href="services.html#compliance" aria-label="Details: GST, Income Tax and Company Law Compliance">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="area "><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/><path d="M8.5 11l1.8 1.8 3.2-3.3"/></svg></span><span class="num">05</span><h3>Audit and Assurance</h3><p>Audits under law and audits that banks and businesses ask for.</p><a class="more" href="services.html#audit" aria-label="Details: Audit and Assurance">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="area wide"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 16l4-5 3 3 5-7"/><path d="M15 7h3v3"/></svg></span><span class="num">06</span><h3>Valuation</h3><p>Valuation of securities and financial assets by an IBBI Registered Valuer.</p><a class="more" href="services.html#valuation" aria-label="Details: Valuation">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="area wide"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 21h18"/></svg></span><span class="num">07</span><h3>Bank Finance and Consultancy</h3><p>Papers that a bank needs to study a loan proposal, and management consultancy.</p><a class="more" href="services.html#bank-finance" aria-label="Details: Bank Finance and Consultancy">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article></div>
-</div>
-</section>
+<section id="practice"><div class="wrap">
+  <div class="sec-head">
+    <h2 class="sec">What the firm works on</h2>
+    <p>The firm gives these services within the rules of the Institute of Chartered Accountants of India and the law.</p>
+  </div>
+  <div class="practice">
+    <a class="row" href="services.html#gst"><span class="no">01</span><h3>GST Notices and Appeals</h3>
+      <p>Replies to notices such as <b>ASMT-10, DRC-01A and DRC-01</b>, first appeals in Form GST APL-01, appeals before the GST Appellate Tribunal, refunds, department audits, and inspection, search and seizure.</p><span class="go">Details →</span></a>
+    <a class="row" href="services.html#income-tax"><span class="no">02</span><h3>Income Tax Assessments and Appeals</h3>
+      <p>Replies in <b>scrutiny and faceless assessment</b>, appeals before the Commissioner (Appeals) and the Income Tax Appellate Tribunal, search and seizure cases, and applications for stay of demand.</p><span class="go">Details →</span></a>
+    <a class="row" href="services.html#subsidy"><span class="no">03</span><h3>Jharkhand Industrial Subsidy</h3>
+      <p>Work under the <b>Jharkhand industrial and MSME policies</b>, inside the scope of a Chartered Accountant.</p><span class="go">Details →</span></a>
+    <a class="row" href="services.html#compliance"><span class="no">04</span><h3>GST, Income Tax and Company Law Compliance</h3>
+      <p>GST returns with <b>GSTR-9 and GSTR-9C</b>, GST audit, income tax returns and tax audit, TDS, accounts and company law filings.</p><span class="go">Details →</span></a>
+    <a class="row" href="services.html#audit"><span class="no">05</span><h3>Audit and Assurance</h3>
+      <p>Audits under law and audits that <b>banks and businesses</b> ask for.</p><span class="go">Details →</span></a>
+    <a class="row" href="services.html#valuation"><span class="no">06</span><h3>Valuation</h3>
+      <p>Valuation of <b>securities and financial assets</b> by an IBBI Registered Valuer.</p><span class="go">Details →</span></a>
+    <a class="row" href="services.html#bank-finance"><span class="no">07</span><h3>Bank Finance and Consultancy</h3>
+      <p>Papers that a bank needs to study a <b>loan proposal</b>, and management consultancy.</p><span class="go">Details →</span></a>
+  </div>
+</div></section>
 
-<section class="sec dark">
-<div class="wrap">
-<div class="sec-h"><div><p class="eyebrow">A general guide</p><h2>From tax order to tribunal: the appeal route</h2></div>
-<p>If a GST or income tax officer passes an order against you, you can appeal. Each step has a fixed time limit, counted from the date the order reaches you.</p></div>
-<div class="route"><div class="track"><div class="track-h"><b>GST</b><span>CGST Act, sections 107 and 112</span></div><ol class="stops"><li class="stop"><i>1</i><b>Order of the officer</b><small>Demand order in Form GST DRC-07</small></li><li class="stop"><i>2</i><b>First appeal</b><small>To the Appellate Authority, Form GST APL-01, with pre-deposit of 10% of the disputed tax</small><span class="t">3 months</span></li><li class="stop"><i>3</i><b>GST Appellate Tribunal</b><small>Form GST APL-05, with a further pre-deposit of 10% of the disputed tax</small><span class="t">3 months</span></li><li class="stop"><i>4</i><b>High Court</b><small>Only on a substantial question of law</small></li></ol></div><div class="track"><div class="track-h"><b>Income tax</b><span>Income-tax Act, 2025</span></div><ol class="stops"><li class="stop"><i>1</i><b>Assessment order</b><small>Order of the Assessing Officer, with a notice of demand</small></li><li class="stop"><i>2</i><b>First appeal</b><small>To the Commissioner (Appeals) or Joint Commissioner (Appeals), Form 99 (Form 35 under the old Act), online</small><span class="t">30 days</span></li><li class="stop"><i>3</i><b>Income Tax Appellate Tribunal</b><small>Form 115 (Form 36 under the old Act); the ITAT has a bench at Ranchi</small><span class="t">2 months from month-end</span></li><li class="stop"><i>4</i><b>High Court</b><small>Only on a substantial question of law</small></li></ol></div>
-<p class="route-note">General guide only. Time limits and pre-deposit rules change; read the order and the current law for your case. Details are in the <a href="articles/gst-first-appeal.html">GST appeal</a> and <a href="articles/income-tax-appeal.html">income tax appeal</a> articles.</p></div>
-</div>
-</section>
+<section class="appeal"><div class="wrap">
+  <div class="sec-head">
+    <h2 class="sec">From tax order to tribunal: the appeal route</h2>
+    <p>If a GST or income tax officer passes an order against you, you can appeal. Each step has a fixed time limit, counted from the date the order reaches you.</p>
+  </div>
 
-<section class="sec">
-<div class="wrap">
-<div class="sec-h"><div><p class="eyebrow">The partners</p><h2>Four Chartered Accountants</h2></div>
-<p>The firm has 4 partners and 5 professional team members. The managing partner has been in practice since 2013.</p></div>
-<div class="people"><div class="pc"><span class="av ph"><img src="assets/partners/shreekant-sharma.jpg" alt="Photo of CA Shreekant Sharma" width="160" height="160" loading="lazy"></span><h3>CA Shreekant Sharma</h3><p class="role" style="margin:0">Founder and Managing Partner</p><p class="q" style="margin:0">B.Com (Hons.), FCA</p></div><div class="pc"><span class="av ph"><img src="assets/partners/gunjan-arora.jpg" alt="Photo of CA Gunjan Arora" width="160" height="160" loading="lazy"></span><h3>CA Gunjan Arora</h3><p class="role" style="margin:0">Partner</p><p class="q" style="margin:0">B.Com (Hons.), ACA</p></div><div class="pc"><span class="av ph"><img src="assets/partners/anshu-choudhary.jpg" alt="Photo of CA Anshu Choudhary" width="160" height="160" loading="lazy"></span><h3>CA Anshu Choudhary</h3><p class="role" style="margin:0">Partner</p><p class="q" style="margin:0">B.Com (Hons.), ACA</p></div><div class="pc"><span class="av ph"><img src="assets/partners/suman-agrawal.jpg" alt="Photo of CA Suman Agrawal" width="160" height="160" loading="lazy"></span><h3>CA Suman Agrawal</h3><p class="role" style="margin:0">Partner</p><p class="q" style="margin:0">B.Com, ACA</p></div></div>
-<p style="margin-top:28px"><a class="more" href="about.html">About the firm, the partners and the team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-</div>
-</section>
+  <div class="route">
+    <h3>GST <span>CGST Act, sections 107 and 112</span></h3>
+    <div class="steps">
+      <div class="step"><i>1</i><h4>Order of the officer</h4><p>Demand order in Form GST DRC-07.</p></div>
+      <div class="step"><i>2</i><h4>First appeal</h4><p>To the Appellate Authority, Form GST APL-01, with pre-deposit of 10% of the disputed tax.</p><span class="pill">3 months</span></div>
+      <div class="step"><i>3</i><h4>GST Appellate Tribunal</h4><p>Form GST APL-05, with a further pre-deposit of 10% of the disputed tax.</p><span class="pill">3 months</span></div>
+      <div class="step"><i>4</i><h4>High Court</h4><p>Only on a substantial question of law.</p></div>
+    </div>
+  </div>
 
-<section class="sec sand">
-<div class="wrap">
-<div class="sec-h"><div><p class="eyebrow">Articles</p><h2>Guides on GST, income tax and Jharkhand subsidy</h2></div>
-<p>On tax disputes and Jharkhand subsidy rules. For general education only; check the date of each article.</p></div>
-<div class="guides"><article class="gc"><div class="band"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10"/><path d="M5 8h14"/><path d="M5 8l-3 6a3 3 0 0 0 6 0z"/><path d="M19 8l-3 6a3 3 0 0 0 6 0z"/></svg><span class="tag">Income tax</span></div><div class="body"><h3><a href="articles/revised-income-tax-return-2025-26.html">Found a mistake in your ITR for FY 2025-26? Revise it by 31 March 2027</a></h3><p>Who can file a revised income tax return, the last date for FY 2025-26, and the new fee under section 234-I, in the words of the Finance Act, 2026.</p><div class="meta"><span>22 December 2026</span><span>2 min read</span></div></div></article><article class="gc"><div class="band"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></svg><span class="tag">GST</span></div><div class="body"><h3><a href="articles/gstr-3b-late-filing-interest-auto-populated.html">Filed GSTR-3B late? The portal now adds the interest to your next return</a></h3><p>From the January 2026 tax period, the GST portal works out interest on a late GSTR-3B and fills it in Table 5.1 of the next return. You can raise it, but not lower it.</p><div class="meta"><span>22 December 2026</span><span>3 min read</span></div></div></article><article class="gc"><div class="band"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></svg><span class="tag">GST</span></div><div class="body"><h3><a href="articles/gst-returns-three-year-time-limit.html">GST returns older than three years are now closed: file November 2023 GSTR-3B by 20 December 2026</a></h3><p>Section 39(11) of the CGST Act bars any GST return filed more than three years after its due date. What it covers, the next dates, and what happens if a return is never filed.</p><div class="meta"><span>14 December 2026</span><span>3 min read</span></div></div></article></div>
-<p style="margin-top:28px"><a class="more" href="articles.html">All articles and official portals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-</div>
-</section>
+  <div class="route">
+    <h3>Income tax <span>Income-tax Act, 2025</span></h3>
+    <div class="steps">
+      <div class="step"><i>1</i><h4>Assessment order</h4><p>Order of the Assessing Officer, with a notice of demand.</p></div>
+      <div class="step"><i>2</i><h4>First appeal</h4><p>To the Commissioner (Appeals) or Joint Commissioner (Appeals), Form 99, online.</p><span class="pill">30 days</span></div>
+      <div class="step"><i>3</i><h4>Income Tax Appellate Tribunal</h4><p>Form 115; the ITAT has a bench at Ranchi.</p><span class="pill">2 months from month-end</span></div>
+      <div class="step"><i>4</i><h4>High Court</h4><p>Only on a substantial question of law.</p></div>
+    </div>
+  </div>
+  <p class="note">General guide only. Time limits and pre-deposit rules change; read the order and the current law for your case. Details are in the <a href="articles/gst-first-appeal.html" style="color:var(--gold-soft)">GST appeal</a> and <a href="articles/income-tax-appeal.html" style="color:var(--gold-soft)">income tax appeal</a> articles.</p>
+</div></section>
 
-<section class="sec">
-<div class="wrap duo">
-<div class="panel p1"><svg class="big-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9v6l5-3z"/></svg><p class="eyebrow">Videos</p><h3>Tax law, explained in Hindi</h3>
-<p>Short videos by CA Shreekant Sharma on GST, income tax and Jharkhand industrial subsidy.</p>
-<p class="hi" lang="hi">GST, इनकम टैक्स और झारखंड की उद्योग सब्सिडी पर आसान हिंदी में वीडियो।</p>
-<a class="btn primary" href="videos.html">Go to videos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="panel p2"><svg class="big-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3z"/><path d="M9 10h6M9 13h4"/></svg><p class="eyebrow">WhatsApp channel</p><h3>General tax updates on WhatsApp</h3>
-<p>The firm shares short updates on GST, income tax and Jharkhand subsidies, for general education only.</p>
-<a class="btn line" href="https://whatsapp.com/channel/0029VaFuqqN0VycM4gn5Jc04" target="_blank" rel="noopener">Join the WhatsApp channel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</div>
-</section>
+<section><div class="wrap">
+  <div class="sec-head">
+    <h2 class="sec">The partners</h2>
+    <p>The firm has 4 partners and 5 professional team members. The managing partner has been in practice since 2013.</p>
+  </div>
+  <div class="partners">
+    <div class="partner"><img loading="lazy" src="assets/partners/shreekant-sharma.jpg" alt="CA Shreekant Sharma">
+      <h3>CA Shreekant Sharma</h3><div class="role">Founder and Managing Partner</div><div class="qual">B.Com (Hons.), FCA</div></div>
+    <div class="partner"><img loading="lazy" src="assets/partners/gunjan-arora.jpg" alt="CA Gunjan Arora">
+      <h3>CA Gunjan Arora</h3><div class="role">Partner</div><div class="qual">B.Com (Hons.), ACA</div></div>
+    <div class="partner"><img loading="lazy" src="assets/partners/anshu-choudhary.jpg" alt="CA Anshu Choudhary">
+      <h3>CA Anshu Choudhary</h3><div class="role">Partner</div><div class="qual">B.Com (Hons.), ACA</div></div>
+    <div class="partner"><img loading="lazy" src="assets/partners/suman-agrawal.jpg" alt="CA Suman Agrawal">
+      <h3>CA Suman Agrawal</h3><div class="role">Partner</div><div class="qual">B.Com, ACA</div></div>
+  </div>
+  <p class="team-note">More on the firm, the partners and the team on the <a href="about.html">About page →</a></p>
+</div></section>
 
-<section class="sec sand">
-<div class="wrap">
-<div class="sec-h"><div><p class="eyebrow">Offices</p><h2>Ranchi and Khunti</h2></div><p>Monday to Saturday, 10:30 AM to 7:30 PM. Closed on Sundays and public holidays.</p></div>
-<div class="offices">
-<div class="oc"><p class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Principal office</p><h3>Ranchi</h3><p>Plot 123, Road 1, Basant Vihar Colony<br>Harmu Road, Sahjanand Chowk<br>Ranchi, Jharkhand 834002</p><a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=23.3561394%2C85.3101465" target="_blank" rel="noopener">Open in Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="oc"><p class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Branch office</p><h3>Khunti</h3><p>First Floor, Gaya Munda Complex<br>Khunti, Jharkhand 835210</p><a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=23.0741905%2C85.2796119" target="_blank" rel="noopener">Open in Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="oc"><p class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Phone and email</p><h3>Contact</h3><ul>
-<li><a href="tel:+918797747924">+91 87977 47924</a></li><li><a href="tel:+919570644446">+91 95706 44446</a></li>
-<li><a href="https://wa.me/918797747924" target="_blank" rel="noopener">+91 87977 47924</a><span>WhatsApp</span></li>
-<li><a href="mailto:shreekant.sharmaa@gmail.com">shreekant.sharmaa@gmail.com</a></li></ul></div>
-</div>
-</div>
-</section>
+<section class="guides"><div class="wrap">
+  <div class="sec-head">
+    <h2 class="sec">Guides on GST, income tax and Jharkhand subsidy</h2>
+    <p>On tax disputes and Jharkhand subsidy rules. For general education only; check the date of each article.</p>
+  </div>
+  <div class="guide-grid">
+    <a class="guide" href="articles/gst-returns-three-year-time-limit.html"><span class="tag">GST · 14 December 2026 · 3 min read</span><h3>GST returns older than three years are now closed: file November 2023 GSTR-3B by 20 December 2026</h3>
+      <p>Section 39(11) of the CGST Act bars any GST return filed more than three years after its due date. What it covers, the next dates, and what happens if a return is never filed.</p><span class="go">Read the guide →</span></a>
+    <a class="guide" href="articles/belated-income-tax-return-2025-26.html"><span class="tag">Income tax · 13 December 2026 · 3 min read</span><h3>Missed the ITR due date for FY 2025-26? File a belated return by 31 December 2026</h3>
+      <p>How to file a belated income tax return for FY 2025-26, the late fee and interest, and what happens after 31 December 2026.</p><span class="go">Read the guide →</span></a>
+    <a class="guide" href="articles/gstr-9-annual-return-2025-26.html"><span class="tag">GST · 12 December 2026 · 3 min read</span><h3>GST annual return for FY 2025-26: GSTR-9 and GSTR-9C by 31 December 2026</h3>
+      <p>Who must file GSTR-9 and GSTR-9C for FY 2025-26, the last date, the late fee, and three points to check before you file.</p><span class="go">Read the guide →</span></a>
+  </div>
+  <p class="team-note"><a href="articles.html">All articles and official portals →</a></p>
+  <div class="duo">
+    <div class="panel dark">
+      <h3>Tax law, explained in Hindi</h3>
+      <p>Short videos by CA Shreekant Sharma on GST, income tax and Jharkhand industrial subsidy.</p>
+      <p class="hindi" lang="hi">GST, इनकम टैक्स और झारखंड की उद्योग सब्सिडी पर आसान हिंदी में वीडियो।</p>
+      <a class="btn btn-rust" href="videos.html">Go to videos</a>
+    </div>
+    <div class="panel light">
+      <h3>General tax updates on WhatsApp</h3>
+      <p>The firm shares short updates on GST, income tax and Jharkhand subsidies, for general education only.</p>
+      <a class="btn btn-rust" href="https://whatsapp.com/channel/0029VaFuqqN0VycM4gn5Jc04" target="_blank" rel="noopener">Join the WhatsApp channel</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="offices"><div class="wrap">
+  <div class="sec-head">
+    <h2 class="sec">Ranchi and Khunti</h2>
+    <p>Monday to Saturday, 10:30 AM to 7:30 PM. Closed on Sundays and public holidays.</p>
+  </div>
+  <div class="offices">
+    <div class="office"><h3>Ranchi — principal office</h3>
+      <p>Plot 123, Road 1, Basant Vihar Colony<br>Harmu Road, Sahjanand Chowk<br>Ranchi, Jharkhand 834002</p>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=23.3561394%2C85.3101465" target="_blank" rel="noopener">Open in Google Maps →</a></div>
+    <div class="office"><h3>Khunti — branch office</h3>
+      <p>First Floor, Gaya Munda Complex<br>Khunti, Jharkhand 835210</p>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=23.0741905%2C85.2796119" target="_blank" rel="noopener">Open in Google Maps →</a></div>
+    <div class="office"><h3>Contact</h3>
+      <div class="line"><span>Phone</span><b><a href="tel:+918797747924" style="text-decoration:none">+91 87977 47924</a></b></div>
+      <div class="line"><span>Phone</span><b><a href="tel:+919570644446" style="text-decoration:none">+91 95706 44446</a></b></div>
+      <div class="line"><span>WhatsApp</span><b><a href="https://wa.me/918797747924" target="_blank" rel="noopener" style="text-decoration:none">+91 87977 47924</a></b></div>
+      <div class="line"><span>Email</span><b><a href="mailto:shreekant.sharmaa@gmail.com" style="text-decoration:none">shreekant.sharmaa@gmail.com</a></b></div>
+    </div>
+  </div>
+</div></section>
+
 </main>
-<footer class="foot">
-<div class="wrap cols">
-<div><p class="fname">Shreekant Sharma &amp; Associates</p><p>Chartered Accountants</p><p>ICAI Firm Registration No. 020073C</p><p>Established 13 January 2015</p></div>
-<div><h4>Principal office</h4><p>Plot 123, Road 1, Basant Vihar Colony</p><p>Harmu Road, Sahjanand Chowk</p><p>Ranchi, Jharkhand 834002</p><h4 style="margin-top:22px">Branch office</h4><p>First Floor, Gaya Munda Complex</p><p>Khunti, Jharkhand 835210</p></div>
-<div><h4>Contact</h4><ul><li><a href="tel:+918797747924">+91 87977 47924</a></li><li><a href="tel:+919570644446">+91 95706 44446</a></li><li>WhatsApp: <a href="https://wa.me/918797747924" target="_blank" rel="noopener">+91 87977 47924</a></li><li><a href="mailto:shreekant.sharmaa@gmail.com">shreekant.sharmaa@gmail.com</a></li><li>Monday to Saturday, 10:30 AM to 7:30 PM</li></ul></div>
-<div><h4>Pages</h4><ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="articles.html">Articles</a></li><li><a href="schemes.html">Schemes</a></li><li><a href="videos.html">Videos</a></li><li><a href="contact.html">Contact</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="https://whatsapp.com/channel/0029VaFuqqN0VycM4gn5Jc04" target="_blank" rel="noopener">WhatsApp channel</a></li></ul></div>
-</div>
-<div class="wrap fine"><p>This website gives information about the firm as allowed by the Institute of Chartered Accountants of India (ICAI). It is not an advertisement or a solicitation of work. Articles and videos are for general education, not advice for your case. <a href="disclaimer.html">Disclaimer</a>.</p><p>Last updated 22 December 2026</p></div>
-</footer>
+<footer><div class="wrap">
+  <div class="foot">
+    <div><h4>Shreekant Sharma &amp; Associates</h4>
+      <p>Chartered Accountants<br>ICAI Firm Registration No. 020073C<br>Established 13 January 2015</p></div>
+    <div><h4>Principal office</h4><p>Plot 123, Road 1, Basant Vihar Colony, Harmu Road, Sahjanand Chowk, Ranchi 834002</p></div>
+    <div><h4>Branch office</h4><p>First Floor, Gaya Munda Complex, Khunti, Jharkhand 835210</p></div>
+    <div><h4>Pages</h4>
+      <a href="about.html">About</a><a href="services.html">Services</a><a href="articles.html">Articles</a><a href="schemes.html">Schemes</a>
+      <a href="videos.html">Videos</a><a href="contact.html">Contact</a><a href="disclaimer.html">Disclaimer</a>
+      <a href="https://whatsapp.com/channel/0029VaFuqqN0VycM4gn5Jc04" target="_blank" rel="noopener">WhatsApp channel</a></div>
+  </div>
+  <div class="foot-base">
+    <span>This website gives information about the firm as allowed by the Institute of Chartered Accountants of India (ICAI). It is not an advertisement or a solicitation of work. Articles and videos are for general education, not advice for your case. <a href="disclaimer.html" style="display:inline">Disclaimer</a>.</span>
+    <span>Last updated 18 December 2026</span>
+  </div>
+</div></footer>
 </body>
 </html>
