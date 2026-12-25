@@ -1,0 +1,66 @@
+/* Home page, design B (dark), 25 Dec 2026. Uses the colours and type of style.css. */
+.home .top{position:absolute;left:0;right:0;top:0;background:linear-gradient(180deg,rgba(4,10,7,.7),rgba(4,10,7,0));border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.h-hero{position:relative;min-height:min(100vh,860px);display:flex;flex-direction:column;justify-content:flex-end;background:#000;overflow:hidden;padding-top:110px}
+.h-hero picture,.h-hero>picture img{position:absolute;inset:0;width:100%;height:100%}
+.h-hero picture img{object-fit:cover;object-position:60% 50%;filter:brightness(.85)}
+.h-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,10,7,.9) 0%,rgba(4,10,7,.72) 40%,rgba(4,10,7,.2) 75%,rgba(4,10,7,.1) 100%),linear-gradient(180deg,rgba(4,10,7,.5) 0%,rgba(4,10,7,0) 30%,rgba(4,10,7,.2) 60%,rgba(7,17,12,1) 100%)}
+.h-hero>.wrap{position:relative;z-index:1;width:100%}
+.h-mid{padding-bottom:28px;padding-top:40px}
+.h-mid h1{font-size:clamp(40px,5.4vw,72px);line-height:1.02;max-width:11em;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.h-mid p{line-height:1.55;font-size:clamp(17px,1.6vw,20px);color:#e6ebe6;max-width:36em;margin:18px 0 0;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.h-doors{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-bottom:40px}
+.h-door{display:block;text-decoration:none;color:var(--ink);background:rgba(10,22,16,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:22px 24px;transition:border-color .15s}
+.h-door:hover{border-color:var(--gold);color:var(--ink)}
+.h-door small{color:var(--gold);font-size:13px;font-weight:600}
+.h-door h2{font-size:clamp(22px,2.4vw,30px);margin:6px 0}
+.h-door p{margin:0;color:var(--muted);font-size:15px}
+.h-credit{position:absolute;right:12px;bottom:8px;font-size:11px;color:rgba(255,255,255,.55);z-index:1}
+.h-bar{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.h-bar dl{display:flex;flex-wrap:wrap;gap:14px 44px;margin:0;padding:20px 0}
+.h-bar dt{font-size:12.5px;color:var(--muted)}.h-bar dd{margin:0;font-weight:600}
+.h-note{font-size:14px;color:var(--muted);padding-top:16px;margin:0}
+.h-sec{padding:clamp(52px,7vw,96px) 0}
+.h-alt{background:var(--paper)}
+.h-sh{margin-bottom:32px;max-width:44em}.h-sh h2{font-size:clamp(32px,4vw,52px)}.h-sh p{color:var(--muted);margin:10px 0 0}
+.h-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.h-svc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px}
+.h-svc:hover{border-color:var(--gold);color:var(--ink)}
+.h-svc svg{width:28px;height:28px;color:var(--gold);stroke:currentColor;fill:none;stroke-width:1.6}
+.h-svc h3{font-size:17.5px}.h-svc p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+.h-ov{display:grid;grid-template-columns:1.1fr 1fr;border-radius:16px;overflow:hidden;background:var(--ink);color:#14201a}
+.h-l{padding:clamp(24px,4vw,44px)}.h-l small{font-weight:700;color:#a63f16;font-size:13px}
+.h-l h2{font-size:clamp(28px,3.2vw,42px);margin:8px 0 12px;color:#14201a}
+.h-l p{color:#3f4b44;margin:0 0 12px}.h-l a{color:#14201a}
+.h-btn2{display:inline-block;margin-top:8px;font-weight:600;color:#a63f16!important}
+.h-r{background:#14201a;color:var(--ink);padding:clamp(24px,4vw,44px)}
+.h-r h3{font-size:15px;color:var(--gold)}
+.h-r ul{padding:0;margin:8px 0 0;list-style:none}
+.h-r li{padding:11px 0 11px 24px;position:relative;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5}
+.h-r li::before{content:"";position:absolute;left:2px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--rust)}
+.h-btn{display:inline-flex;align-items:center;background:var(--gold);color:#14201a;text-decoration:none;padding:11px 20px;border-radius:99px;font-weight:600;min-height:44px}
+.h-btn:hover{background:#fff;color:#14201a}
+.h-steps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.h-tr{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px}
+.h-tr h3{font-size:22px;margin-bottom:14px}.h-tr small{color:var(--muted);font-size:14px;font-weight:400}
+.h-tr ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.h-tr li{position:relative;padding:0 0 18px 22px}
+.h-tr li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.h-tr li b{display:block}.h-tr li span{color:var(--muted);font-size:15px;line-height:1.5;display:block}
+.h-tr li em{display:table;margin-top:6px;font-style:normal;font-size:13px;color:#14201a;background:var(--gold);padding:1px 8px;border-radius:99px}
+.h-rn{color:var(--muted);font-size:14px;margin-top:16px}
+.h-ppl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.h-pp{border-radius:14px;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+.h-pp img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.h-pp div{padding:14px 16px}.h-pp h3{font-size:18px}.h-pp p{margin:2px 0 0;color:var(--muted);font-size:14.5px;line-height:1.45}
+.h-more{display:inline-block;margin-top:24px;color:var(--gold);font-weight:600}
+.h-gs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.h-gd{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none;color:var(--ink)}
+.h-gd:hover{border-color:var(--gold);color:var(--ink)}
+.h-tg{font-size:13px;color:var(--gold)}.h-gd h3{font-size:19px;margin:8px 0}.h-gd p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}
+.h-two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.h-two>div{border:1px solid var(--line);border-radius:14px;padding:24px}.h-two h3{font-size:21px}.h-two p{color:var(--muted);margin:8px 0 16px}
+.h-offs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.h-o{border:1px solid var(--line);border-radius:14px;padding:22px}.h-o h3{font-size:18px}.h-o p{color:var(--muted);margin:8px 0}
+@media(max-width:1060px){.h-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.h-doors,.h-ov,.h-steps,.h-gs,.h-offs,.h-two{grid-template-columns:1fr}.h-ppl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.h-grid{grid-template-columns:1fr}.h-hero{min-height:auto;padding-top:80px}.h-mid{padding-top:70px}.h-bar dl{gap:12px 28px}}

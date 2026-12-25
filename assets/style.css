@@ -1,4 +1,4 @@
-/* Design v2 (11 Dec 2026)
+/* Design v3, dark (25 Dec 2026), on the structure of design v2 (11 Dec 2026)
    VOICE   a CA firm's calm, factual notice board; no self-praise (ICAI)
    IDEA    a well-made printed annual report: serif headlines, ruled columns, one accent
    PICTURE line motif after the Sohrai wall art of Jharkhand on the deep green bands
@@ -7,21 +7,17 @@
    LAYOUT  sticky header; home: hero + fact strip, practice areas, appeal route, partners, guides, offices */
 
 :root{
-  --deep:#0b2b28;--green:#12403c;--green2:#1d5a54;--green3:#2f7a70;
-  --rust:#b5532f;--rust2:#d0714b;--gold:#c8a96a;
-  --bg:#f7f3ec;--paper:#fffdf9;--sand:#efe6d6;--ink:#1c2523;--muted:#5a6663;--line:#e4dccd;
-  --on:#f7f3ec;--on2:#bcd2cc;--on3:#8fb1a9;
-  --shadow:0 1px 2px rgba(11,43,40,.06),0 10px 30px -12px rgba(11,43,40,.18);
-  --shadow2:0 2px 4px rgba(11,43,40,.08),0 22px 44px -18px rgba(11,43,40,.32);
+  --deep:#040b07;--green:#0f1f17;--green2:#f6d9a8;--green3:#f6d9a8;
+  --rust:#ff9466;--rust2:#ffab85;--gold:#f6d9a8;
+  --bg:#07110c;--paper:#0d1a13;--sand:#13241b;--ink:#f3f1ea;--muted:#a9b3ab;--line:#24352b;
+  --on:#f3f1ea;--on2:#c9d1ca;--on3:#97a39a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 30px -12px rgba(0,0,0,.6);
+  --shadow2:0 2px 4px rgba(0,0,0,.3),0 22px 44px -18px rgba(0,0,0,.7);
   --r:14px;
-  --serif:Fraunces,"Iowan Old Style",Georgia,serif;
-  --sans:Hind,"Nirmala UI","Segoe UI",Arial,sans-serif;
-  color-scheme:light;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:Inter,Hind,"Nirmala UI","Segoe UI",Arial,sans-serif;
+  color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--deep:#071d1b;--green:#0d2f2c;--green2:#7cc0b4;--green3:#7cc0b4;--rust:#e38d67;--rust2:#eda283;--gold:#d6bc84;--bg:#0f1716;--paper:#151f1d;--sand:#1b2826;--ink:#ebe6dd;--muted:#a8b5b1;--line:#2a3633;--shadow:0 1px 2px rgba(0,0,0,.3),0 12px 30px -12px rgba(0,0,0,.6);--shadow2:0 2px 4px rgba(0,0,0,.3),0 22px 44px -18px rgba(0,0,0,.7);color-scheme:dark}
-}
-:root[data-theme="dark"]{--deep:#071d1b;--green:#0d2f2c;--green2:#7cc0b4;--green3:#7cc0b4;--rust:#e38d67;--rust2:#eda283;--gold:#d6bc84;--bg:#0f1716;--paper:#151f1d;--sand:#1b2826;--ink:#ebe6dd;--muted:#a8b5b1;--line:#2a3633;--shadow:0 1px 2px rgba(0,0,0,.3),0 12px 30px -12px rgba(0,0,0,.6);--shadow2:0 2px 4px rgba(0,0,0,.3),0 22px 44px -18px rgba(0,0,0,.7);color-scheme:dark}
 
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
@@ -398,3 +394,98 @@ svg{flex:none}
 .av.ph{background:var(--sand);overflow:hidden;padding:0}
 .av.ph img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%}
 .partner .av{width:88px;height:88px;font-size:30px}
+
+/* ================= Design v3, dark (25 Dec 2026) =================
+   Same look as the home page design B that Seth chose on 25 Dec 2026:
+   near-black green, cream-gold accent, Instrument Serif for big headings, Inter for text. */
+.stats b{color:var(--gold)}
+body{font:17px/1.7 var(--sans);letter-spacing:-.003em}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.08}
+h3,h4{font-family:var(--sans);font-weight:600;letter-spacing:-.01em;line-height:1.25}
+h3{font-size:19px}
+a{color:var(--gold)}
+a:hover{color:#fff}
+::selection{background:var(--gold);color:#14201a}
+:focus-visible{outline-color:var(--gold)}
+.util{display:none}
+.arc,.hero-art{display:none}
+/* site header */
+.top{background:rgba(7,17,12,.86);backdrop-filter:saturate(1.3) blur(14px);-webkit-backdrop-filter:saturate(1.3) blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.bar{min-height:72px;gap:20px}
+.firm{margin-right:auto;color:var(--ink)}
+.firm:hover{color:var(--ink)}
+.firm .ca-logo{height:42px;padding:3px 4px;border-radius:7px}
+.firm b{font:600 17px/1.2 var(--sans);letter-spacing:-.01em}
+.firm small{font-size:13px;color:var(--muted)}
+.nav{gap:0}
+.nav a{padding:10px 11px;font-size:14.5px;font-weight:500;color:var(--ink);opacity:.82;border-radius:999px}
+.nav a:hover{opacity:1;background:rgba(255,255,255,.06);color:var(--ink)}
+.nav a[aria-current="page"]{background:none;opacity:1;color:var(--gold);box-shadow:inset 0 -2px 0 var(--gold);border-radius:0}
+.call{display:inline-flex;align-items:center;gap:8px;flex:none;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:8px 15px;color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;white-space:nowrap}
+.call:hover{border-color:var(--gold);color:var(--gold)}
+.call svg{width:16px;height:16px;stroke:currentColor;flex:none}
+.burger{background:transparent;border-color:rgba(255,255,255,.3);color:var(--ink);order:3}
+.burger i,.burger i::before,.burger i::after{background:var(--ink)}
+@media (max-width:1180px){
+  .burger{display:inline-flex}
+  .top nav{position:absolute;left:0;right:0;top:100%;background:#0a1610;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav-t:checked ~ nav{display:block}
+  .nav{flex-direction:column;align-items:stretch;padding:10px max(5vw,16px) 16px}
+  .nav a{padding:12px 14px;border-radius:10px;font-size:17px;opacity:1}
+  .nav a[aria-current="page"]{box-shadow:none;background:rgba(246,217,168,.1)}
+}
+@media (max-width:640px){
+  .bar{gap:10px;min-height:64px}
+  .firm{gap:10px}.firm .ca-logo{height:36px}
+  .firm b{font-size:15px;line-height:1.2}.firm small{display:none}
+  .call{padding:0;width:42px;height:42px;justify-content:center}
+  .call span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .burger{padding:0 13px;height:42px;font-size:14px}
+}
+@media (max-width:360px){.burger{font-size:0;gap:0;width:42px;justify-content:center;padding:0}.firm b{font-size:14px}}
+/* page heads: a strip of the Patratu valley night photo */
+.phead{background:#030805 url(patratu-night-strip.jpg) 70% 55%/cover no-repeat;color:var(--on)}
+.phead::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,10,7,.94) 0%,rgba(4,10,7,.82) 45%,rgba(4,10,7,.45) 80%,rgba(4,10,7,.3) 100%),linear-gradient(180deg,rgba(4,10,7,.2),rgba(7,17,12,.95))}
+.phead .wrap{position:relative;z-index:1}
+.phead h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5.4vw,64px);letter-spacing:-.01em;line-height:1.04;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.phead p.intro{color:#e3e8e3}
+.phead .crumb,.phead .crumb a{color:var(--on2)}
+/* bands and cards that had the light motif */
+.dark,.hero,.area.big,.panel.p1,.gc .band,.feature .art{background-image:none}
+.dark{background:var(--sand)}
+.gc .band,.feature .art{background:linear-gradient(135deg,#16301f,#0b1912)}
+.area.big:nth-child(2){background-color:#0a1610}
+.btn.primary,.btn-rust{background:var(--gold);color:#14201a}
+.btn.primary:hover,.btn-rust:hover{background:#fff;color:#14201a}
+.btn.line{background:transparent;border-color:rgba(255,255,255,.3);color:var(--ink)}
+.btn.line:hover{border-color:var(--gold);color:var(--gold)}
+.stop .t{background:var(--gold);color:#14201a}
+.tag{background:rgba(246,217,168,.12);color:var(--gold)}
+.svc .ic,.av{background:#16301f;color:var(--gold)}
+.av{box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--line)}
+.article th{background:#16301f;color:var(--ink)}
+.article td,.article th{border-color:var(--line)}
+.notice{border-left-color:var(--gold)}
+.svc:target{border-color:var(--gold);box-shadow:0 0 0 3px rgba(246,217,168,.18)}
+@keyframes svcflash{0%{background:color-mix(in srgb,var(--gold) 14%,var(--paper))}100%{background:var(--paper)}}
+.stop b,.track-h b,.empty b,.glance .mp b{font-family:var(--sans);font-weight:600}
+.sch .foot{background:none;color:var(--muted);font-size:13.5px}
+.sch .foot a{color:var(--gold)}
+/* long reading text */
+.article{color:#e9ebe6}
+.article p,.article li{line-height:1.75}
+.article h2{font-size:clamp(28px,3.2vw,38px);margin-top:1.4em}
+.article h3{font-size:20px}
+.article a{color:var(--gold);text-decoration:underline;text-decoration-color:rgba(246,217,168,.45)}
+.article blockquote{border-left:3px solid var(--gold);color:var(--on2)}
+/* site footer */
+.foot{background:var(--deep);color:var(--muted);border-top:1px solid var(--line)}
+.foot h4{color:var(--gold);font:600 12.5px/1 var(--sans);letter-spacing:.12em}
+.foot .fname{font:400 30px/1.1 var(--serif);color:var(--ink)}
+.foot a{color:var(--ink)}
+.foot a:hover{color:var(--gold)}
+.foot .fine{border-top-color:var(--line);color:var(--on3)}
+.foot .fine a{color:var(--on2);text-decoration:underline}
+@media print{body{background:#fff;color:#000}.top,.foot{display:none}.phead{background:none}.phead::before{display:none}}
+@media (min-width:1260px){.firm b,.firm small{white-space:nowrap}}
+main .sch-grid{grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr))}
