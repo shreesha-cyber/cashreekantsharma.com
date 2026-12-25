@@ -487,5 +487,6 @@ a:hover{color:#fff}
 .foot .fine{border-top-color:var(--line);color:var(--on3)}
 .foot .fine a{color:var(--on2);text-decoration:underline}
 @media print{body{background:#fff;color:#000}.top,.foot{display:none}.phead{background:none}.phead::before{display:none}}
-@media (min-width:1260px){.firm b,.firm small{white-space:nowrap}}
+.firm b{white-space:nowrap}.firm .sep{display:none}.firm .loc{display:block}
+@media (max-width:640px){.firm b{white-space:normal}}
 main .sch-grid{grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr))}
