@@ -18,7 +18,8 @@
 .h-bar{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .h-bar dl{display:flex;flex-wrap:wrap;gap:14px 44px;margin:0;padding:20px 0}
 .h-bar dt{font-size:12.5px;color:var(--muted)}.h-bar dd{margin:0;font-weight:600}
-.h-note{font-size:14px;color:var(--muted);padding-top:16px;margin:0}
+.h-note-w{padding-top:24px}
+.h-note{font-size:14.5px;line-height:1.6;color:var(--muted);margin:0;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:14px 18px}
 .h-sec{padding:clamp(52px,7vw,96px) 0}
 .h-alt{background:var(--paper)}
 .h-sh{margin-bottom:32px;max-width:44em}.h-sh h2{font-size:clamp(32px,4vw,52px)}.h-sh p{color:var(--muted);margin:10px 0 0}

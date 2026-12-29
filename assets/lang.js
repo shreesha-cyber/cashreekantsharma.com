@@ -237,12 +237,14 @@
     "The firm shares short updates on GST, income tax and Jharkhand subsidies, for general education only.": "फर्म GST, आयकर और झारखंड सब्सिडी से जुड़ी संक्षिप्त जानकारी केवल सामान्य शिक्षा के उद्देश्य से साझा करती है।",
     "Join our WhatsApp channel": "हमारे व्हाट्सएप चैनल से जुड़ें",
     "Ranchi — Principal office": "रांची — प्रमुख कार्यालय",
-    "Khunti — Branch office": "खूंटी — शाखा कार्यालय"
+    "Khunti — Branch office": "खूंटी — शाखा कार्यालय",
+    "(also WhatsApp)": "(व्हाट्सएप भी उपलब्ध)"
   };
 
   // HTML-level translations for mixed inline-link paragraphs (footer fine print, homepage note)
   var HI_HTML = {
     "home_note": 'यह वेबसाइट केवल फर्म की सामान्य जानकारी देती है। यह कोई विज्ञापन या कार्य की याचना नहीं है। यहां दी गई कोई भी सामग्री आपके विशेष मामले के लिए पेशेवर सलाह नहीं है। कृपया <a href="disclaimer.html">अस्वीकरण (Disclaimer)</a> पढ़ें।',
+    "home_route_note": 'केवल सामान्य जानकारी हेतु। समय-सीमा और प्री-डिपॉज़िट के नियम बदल सकते हैं; अपने मामले के लिए आदेश और वर्तमान कानून अवश्य पढ़ें। विस्तृत विवरण <a href="articles/gst-first-appeal.html">GST अपील</a> और <a href="articles/income-tax-appeal.html">आयकर अपील</a> लेखों में देखें।',
     "foot_fine": 'यह वेबसाइट भारतीय चार्टर्ड अकाउंटेंट्स संस्थान (ICAI) के दिशानिर्देशों के अनुसार फर्म की सामान्य जानकारी देती है। यह विज्ञापन या कार्य की याचना नहीं है। लेख और वीडियो केवल सामान्य शिक्षा के लिए हैं, आपके मामले के लिए सलाह नहीं। <a href="{P}disclaimer.html">अस्वीकरण</a> · <a href="{P}privacy-policy.html">गोपनीयता नीति</a>।'
   };
 
@@ -285,6 +287,10 @@
     var hNote = document.querySelector("p.h-note");
     if (hNote) {
       htmlRecords.push({ el: hNote, en: hNote.innerHTML, hi: HI_HTML.home_note });
+    }
+    var hRouteNote = document.querySelector("p.h-rn");
+    if (hRouteNote) {
+      htmlRecords.push({ el: hRouteNote, en: hRouteNote.innerHTML, hi: HI_HTML.home_route_note });
     }
     var fineFirst = document.querySelector("footer.foot .fine p:first-child");
     if (fineFirst) {
